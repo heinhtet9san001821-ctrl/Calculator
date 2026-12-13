@@ -9,14 +9,19 @@ operator=input("Enter the wish: ")
 def addition(num1,num2):
     return num1+num2
 
-def subtraction():
+def subtraction(num1,num2):
     result=num1-num2
+    print("Result:",result)
+def multiplication(num1,num2):
+    result=num1*num2
     print("Result:",result)
     
 if operator =="1":
     addition(num1,num2)
 elif operator =="2":
-    subtraction()
+    subtraction(num1,num2)
+elif operator=="3":
+    multiplication(num1,num2)
 else:
     print("Invalid operator")
-    
+
