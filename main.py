@@ -6,15 +6,15 @@ print("We define 1 for addition, 2 for subtraction, 3 for multiplication and 4 f
 operator=input("Enter the wish: ")
 
 
-def addition():
-    pass
+def addition(num1,num2):
+    return num1+num2
 
 def subtraction():
     result=num1-num2
     print("Result:",result)
     
 if operator =="1":
-    addition()
+    addition(num1,num2)
 elif operator =="2":
     subtraction()
 else:
