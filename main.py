@@ -14,7 +14,7 @@ def subtraction():
     print("Result:",result)
     
 if operator =="1":
-    addition()
+    addition(num1,num2)
 elif operator =="2":
     subtraction()
 else:
