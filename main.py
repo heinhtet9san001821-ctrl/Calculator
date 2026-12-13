@@ -1,10 +1,22 @@
 #Implemented by Hein Htet San, Htoo Kaung Kyaw, Kyi Phyu Khin
 print("Welcome to our calculator program")
 num1=int(input("Enter the first number :"))
-num1=int(input("Enter the second number: "))
+num2=int(input("Enter the second number: "))
 print("We define 1 for addition, 2 for subtraction, 3 for multiplication and 4 for division")
 operator=input("Enter the wish: ")
 
 
 def addition():
     pass
+
+def subtraction():
+    result=num1-num2
+    print("Result:",result)
+    
+if operator =="1":
+    addition()
+elif operator =="2":
+    subtraction()
+else:
+    print("Invalid operator")
+    
