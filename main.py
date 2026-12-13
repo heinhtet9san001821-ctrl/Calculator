@@ -6,5 +6,5 @@ print("We define 1 for addition, 2 for subtraction, 3 for multiplication and 4 f
 operator=input("Enter the wish: ")
 
 
-def addition():
-    pass
+def addition(num1,num2):
+    return num1+num2
