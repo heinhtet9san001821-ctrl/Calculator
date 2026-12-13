@@ -12,11 +12,16 @@ def addition(num1,num2):
 def subtraction():
     result=num1-num2
     print("Result:",result)
+
+def division(num1,num2):
+    return num1/num2
     
 if operator =="1":
     addition(num1,num2)
 elif operator =="2":
     subtraction()
+elif operator =="4":
+    division(num1,num2)
 else:
     print("Invalid operator")
     
